@@ -1,0 +1,35 @@
+.product-card {
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.product-card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-title {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  text-align: center;
+}
+
+.product-price {
+  color: blue;
+  text-align: center;
+}
+
+.product-rating {
+  color: green;
+  text-align: center;
+}

@@ -1,0 +1,95 @@
+/* AdminPage.css */
+
+/* Container styling for the admin panel */
+.admin-panel {
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-family: "Majallab", sans-serif; /* Ensure to import the font in your main CSS */
+  }
+  
+  /* Section headers */
+  .admin-section h3 {
+    color: #704270;
+    margin-bottom: 10px;
+  }
+  
+  /* Input fields */
+  .admin-input {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+    box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.2s ease-in-out;
+  }
+  
+  .admin-input:focus {
+    border-color: #704270;
+    box-shadow: 0px 0px 8px rgba(112, 66, 112, 0.5);
+    outline: none;
+  }
+  
+  /* Buttons */
+  .admin-button {
+    padding: 10px 20px;
+    background-color: #a668a6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out, transform 0.2s;
+  }
+  
+  .admin-button:hover {
+    background-color: #704270;
+    transform: scale(1.05);
+  }
+  
+  .admin-button:disabled {
+    background-color: #ddd;
+    cursor: not-allowed;
+  }
+  
+  /* Table styling */
+  .admin-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .admin-table th,
+  .admin-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 14px;
+  }
+  
+  .admin-table th {
+    background-color: #704270;
+    color: white;
+  }
+  
+  .admin-table tbody tr:nth-child(odd) {
+    background-color: #f9f9f9;
+  }
+  
+  /* Item details */
+  .admin-item-details p {
+    margin: 5px 0;
+    font-size: 14px;
+  }
+  
+  .admin-item-details strong {
+    color: #704270;
+  }
+  

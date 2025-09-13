@@ -1,0 +1,76 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: white;
+    border-bottom: 2px solid #dee2e6;
+    padding: 10px 0;
+  }
+  
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+  }
+  
+  .nav-logo img {
+    width: 60px;
+  }
+  
+  .navbar-brand,
+  .nav-link {
+    color: #495057 !important;
+    border: none;
+    outline: none;
+    background-color: transparent !important;
+    font-size: 14px;
+  }
+  
+  .nav-link.nav-small {
+    margin-right: 15px;
+    font-weight: normal;
+  }
+  
+  .navbar-toggler {
+    border-color: #dee2e6;
+  }
+  
+  .container-fluid {
+    text-align: center;
+  }
+  
+  .navbar-nav {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .navbar-nav.ms-auto {
+    margin-left: auto;
+  }
+  
+  .navbar-nav .nav-link {
+    border: none;
+    outline: none;
+    transition: transform 0.2s, color 0.2s;
+  }
+  
+  .navbar-nav .nav-link:hover {
+    color: #704270 !important;
+    transform: scale(1.1);
+  }
+  
+  .wallet-dropdown-toggle {
+    color: #495057;
+    cursor: pointer;
+    transition: color 0.2s, transform 0.2s;
+  }
+  
+  .wallet-dropdown-toggle:hover {
+    color: #704270;
+    transform: scale(1.1);
+  }
+  
+  .dropdown-menu {
+    text-align: center;
+  }
+  
